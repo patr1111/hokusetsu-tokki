@@ -129,7 +129,7 @@
 (function () {
   var next = document.getElementById('form-next');
   if (next) {
-    next.value = window.location.origin + '/thanks.html';
+    next.value = new URL('thanks.html', window.location.href).href;
   }
 })();
 </script>
