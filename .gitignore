@@ -1,0 +1,23 @@
+# 作業用・抽出物
+作業途中/
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# 元資料（公開リポジトリには載せない）
+*.pdf
+*.pptx
+*.xlsx
+*.xls
+*.doc
+*.docx
+
+# 環境変数
+.env
+.env.*
+
+# エディタ
+.vscode/
+.idea/
+.cursor/

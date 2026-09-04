@@ -1,0 +1,10 @@
+# 静的 HTML（ビルドコマンドなし）
+[build]
+  publish = "."
+  command = ""
+
+[context.deploy-preview]
+  command = ""
+
+[context.branch-deploy]
+  command = ""
