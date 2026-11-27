@@ -228,7 +228,7 @@ ul{margin:0;padding:0;list-style:none}
 .why__text{font-size:.92rem;color:#b9c5d0}
 
 /* ---------- fields ---------- */
-.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-bottom:28px}
+.fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-bottom:28px}
 .fields__item{
   margin:0;border-radius:18px;overflow:hidden;background:#fff;
   border:1px solid var(--line);display:flex;flex-direction:column;
