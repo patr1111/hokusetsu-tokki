@@ -529,3 +529,5 @@ select.contact-form__input{appearance:auto}
 .profileLogo{margin:-8px 0 28px}
 .profileLogo img{width:240px;height:auto}
 .nav .btn--sm{white-space:nowrap;flex:none}
+.nav__name{white-space:nowrap}
+@media (max-width:640px){.nav__name em{display:none}}
