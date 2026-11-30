@@ -532,3 +532,4 @@ select.contact-form__input{appearance:auto}
 .nav__name{white-space:nowrap}
 @media (max-width:640px){.nav__name em{display:none}}
 @media (max-width:1080px){.nav .btn--sm{margin-left:auto}}
+.nav__logo--modurise{width:auto;height:46px;background:#fff;border-radius:8px;padding:3px 5px;box-sizing:content-box}
