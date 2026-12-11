@@ -536,3 +536,9 @@ select.contact-form__input{appearance:auto}
 
 /* 2026-12-11 ヘッダーは modurise ロゴ＋サブ名のみ（社名テキストは表示しない） */
 .nav__name--solo em{font-size:.78rem;letter-spacing:.2em;font-weight:700}
+
+/* 2026-12-11 スマホでもサブ名（SPECIAL EQUIPMENT 等）を表示 */
+@media (max-width:640px){
+  .nav__name--solo em{display:block;font-size:.6rem;letter-spacing:.1em}
+  .nav__inner{gap:12px}
+}
